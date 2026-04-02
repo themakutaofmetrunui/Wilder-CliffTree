@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:cold_ocean",
+    {
+      "id": "clifftree:stone_ocean",
+      "required": false
+    }
+  ]
+}

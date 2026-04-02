@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:swamp",
+    {
+      "id": "wilderwild:dying_forest",
+      "required": false
+    },
+    {
+      "id": "clifftree:coniferous_badlands",
+      "required": false
+    }
+  ]
+}

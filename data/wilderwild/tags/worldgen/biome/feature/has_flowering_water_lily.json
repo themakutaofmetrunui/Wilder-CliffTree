@@ -1,0 +1,18 @@
+{
+  "values": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    {
+      "id": "wilderwild:cypress_wetlands",
+      "required": false
+    },
+    {
+      "id": "clifftree:bog",
+      "required": false
+    },
+    {
+      "id": "clifftree:oasis",
+      "required": false
+    }
+  ]
+}

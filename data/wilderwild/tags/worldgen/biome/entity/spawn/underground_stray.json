@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "wilderwild:frozen_caves",
+      "required": false
+    },
+    {
+      "id": "clifftree:frozen_caves",
+      "required": false
+    }
+  ]
+}

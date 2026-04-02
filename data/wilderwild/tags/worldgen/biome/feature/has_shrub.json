@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:cherry_grove",
+    {
+      "id": "clifftree:shrubland",
+      "required": false
+    }
+  ]
+}
