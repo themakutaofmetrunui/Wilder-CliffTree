@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#c:is_jungle",
+      "required": false
+    },
+    {
+      "id": "clifftree:mushroom_caves",
+      "required": false
+    }
+  ]
+}
